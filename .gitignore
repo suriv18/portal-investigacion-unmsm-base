@@ -37,3 +37,22 @@ Thumbs.db
 dist/
 build/
 out/
+
+# --- SCM Practica 1: exclusiones criticas adicionales ---
+# Cualquier variante de .env es privada; solo la plantilla se versiona
+.env.*
+!.env.example
+
+# Dependencias y entornos virtuales de otros ecosistemas
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Binarios compilados / artefactos de build
+target/
+*.tgz
+
+# Cobertura y cache de herramientas de prueba
+coverage/
+.nyc_output/

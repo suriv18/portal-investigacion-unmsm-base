@@ -15,3 +15,8 @@ class Perfil {
 }
 
 module.exports = { Perfil };
+
+// Validacion simple de correo institucional
+Perfil.prototype.esCorreoInstitucional = function () {
+    return typeof this.correo === 'string' && this.correo.endsWith('@unmsm.edu.pe');
+};

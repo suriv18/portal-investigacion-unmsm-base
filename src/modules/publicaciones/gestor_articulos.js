@@ -5,7 +5,8 @@
 class GestorArticulos {
     calcularImpacto(articulo) {
         const citas = articulo.citas || 0;
-        return { citas, indice: citas };
+        const cuartilWos = articulo.cuartilWos ?? null;
+        return { citas, indice: citas, cuartilWos };
     }
 }
 
